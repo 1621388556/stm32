@@ -1,0 +1,23 @@
+# Keil/ARM build artifacts
+OBJ/
+*.axf
+*.o
+*.d
+*.lst
+*.crf
+
+# Keil project user/settings
+*.uvprojx.user
+*.uvoptx
+
+# Binary/hex files
+*.hex
+*.bin
+
+# Temporary and editor files
+*.tmp
+*~
+*.swp
+
+# Pictures (optional large files)
+PICTURE/
